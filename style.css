@@ -1,1 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
+/* Large screens - Desktop screens  */
+
+body {
+  background-color: darkslateblue;
+  font-family: 'Inter', sans-serif;
+  color: whitesmoke;
+  padding: 20px;
+}
+
+main {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.title {
+  font-weight: bold;
+  font-size: 32px;
+  text-align: center;
+  margin: 15px 0 25px;
+}
+
+.game-options {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.rock-button,
+.paper-button,
+.scissors-button {
+  background-color: transparent;
+  border: 3px white solid;
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.rock-button:hover,
+.paper-button:hover,
+.scissors-button:hover {
+  background-color: rgba(255,255,255,0.15);
+}
+
+.game-status {
+  text-align: center;
+  margin-top: 35px;
+}
+
+.result {
+  font-weight: bold;
+  font-size: 24px;
+  margin-bottom: 18px;
+}
+
+.moves {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 25px 0;
+  font-size: 20px;
+}
+
+.moves span {
+  font-weight: 500;
+}
+
+.moves .move-icon {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.score {
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 45px;
+}
+
+.game-controls {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: 30px;
+  gap: 15px;
+}
+
+.reset-score-button,
+.auto-play-button {
+  color: darkslateblue;
+  background-color: whitesmoke;
+  font-weight: 500;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.reset-score-button:hover,
+.auto-play-button:hover {
+  background-color: lightgray;
+}
+
+/* Medium-screens Tablet screens */
+
+@media (max-width: 768px) {
+  main {
+    max-width: 550px;
+  }
+}
+
+/* Small-screens Mobile screens */
+
+@media (max-width: 480px) {
+  body {
+    padding: 15px;
+  }
+
+  .title {
+    font-size: 26px;
+    margin-bottom: 30px;
+  }
+
+  .game-options {
+    gap: 12px;
+  }
+
+  .rock-button,
+  .paper-button,
+  .scissors-button {
+    width: 85px;
+    height: 85px;
+  }
+  
+  .move-icon {
+    width: 35px;
+    height: 35px;
+  }
+
+  .result {
+    font-size: 21px;
+  }
+
+  .moves {
+    font-size: 16px;
+  }
+
+  .score {
+    font-size: 15px;
+    margin-top: 35px;
+  }
+
+  .reset-score-button,
+  .auto-play-button {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+}
