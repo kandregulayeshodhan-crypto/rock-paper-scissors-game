@@ -33,6 +33,12 @@ main {
   gap: 20px;
 }
 
+.move-icon {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
 .rock-button,
 .paper-button,
 .scissors-button {
